@@ -1,0 +1,33 @@
+PRACTICE TEST
+Auto Email Responder
+Problem Statement
+
+Create an intelligent email response system that retrieves company policies and generates appropriate responses using Gmail MCP.
+
+Technical Requirements
+Store company policies, FAQs, and response templates
+Process emails with batch requests
+Implement tools to receive emails and send emails
+Cache frequently accessed company policies
+Semantic search for relevant policies and templates
+Deliverables
+Gmail-integrated response system
+Batch processing with prompt caching
+Submit GitHub repository link
+
+📊
+
+Score: Grading in progress
+
+https://github.com/hemantacharya1/assignment_misogi/tree/main/Week5/Day2/q1
+
+Correct Answer
+
+W5D2 (LangChain Deep Dive)
+
+Section : W5D2 (LangChain Deep Dive)
+1
+2
+3
+PREVIOUS
+NEXT

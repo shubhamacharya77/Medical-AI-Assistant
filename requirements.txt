@@ -1,0 +1,17 @@
+fastapi
+langchain 
+langchain-core
+langchain-community
+langchain-groq
+langchain-huggingface
+langgraph
+dotenv
+uvicorn
+biopython
+tavily-python
+wikipedia
+sentence-transformers
+python-multipart
+pymupdf
+chromadb
+langsmit
